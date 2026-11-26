@@ -8,6 +8,12 @@
   },
   "overlays": {
     "entries": [
+	  {
+	   "min_format": [97, 1],
+	   "max_format": 9999,
+	   "formats": [97, 9999],
+	   "directory": "97.1"
+	  },
       {
         "min_format": 46,
         "max_format": 9999,
@@ -35,8 +41,8 @@
 	  {
                 "directory": "darkui_compat_overlay",
                 "min_format": 84,
-                "max_format": 9999,
-				"formats": [84,9999]
+                "max_format": 96,
+				"formats": [84,96]
 	  },
 	  {
 		"min_format": 34,
