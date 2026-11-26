@@ -38,3 +38,4 @@ Temporary Items
 .idea/
 .vscode/
 tmp/
+*.kate-swp
